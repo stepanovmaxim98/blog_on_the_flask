@@ -1,0 +1,11 @@
+{% extends 'base.html' %} 
+{% block content %} 
+    <form method="POST">
+        <label for="#">Заголовок</label>
+        <input type="text" name="title" class="form-control" required>
+        <label for="#">Текст</label>
+        <textarea name="content" class="form-control" rows="5"required></textarea>
+        <button>Сохранить</button>
+    </form>
+
+{% endblock %}

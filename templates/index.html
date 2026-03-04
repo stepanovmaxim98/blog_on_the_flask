@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Все посты</h2>
+
+{% if posts %}
+{% for i in posts %}
+<div>
+    <h4>{{ i.title }}</h4>
+    <p>{{ i.text }}</p>
+</div>
+{% endfor %}
+{% else %}
+<p>Постов пока нет</p>
+{% endif %}
+{% endblock %}
